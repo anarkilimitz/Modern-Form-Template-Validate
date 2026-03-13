@@ -1,0 +1,51 @@
+body {
+	position: relative;
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: var(--text);
+	background: #f8fafc;
+	overflow: hidden;
+	font-family: system-ui, sans-serif;
+}
+
+h1 {
+	text-align: center;
+	margin-bottom: 24px;
+	color: var(--text);
+	font-size: 24px;
+}
+
+.container {
+	position: relative;
+	z-index: 1;
+	padding: 20px;
+	width: 100%;
+	max-width: 420px;
+}
+
+.bg {
+	position: fixed;
+	inset: 0;
+	background: linear-gradient(120deg, #ffffff, #f8fafc, #eef2ff);
+	background-size: 300% 300%;
+	animation: bgMove 15s infinite linear;
+	filter: blur(120px);
+	opacity: 0.9;
+}
+
+.card {
+	background: var(--glass);
+	backdrop-filter: blur(20px);
+	border: 1px solid var(--border);
+	border-radius: 20px;
+	padding: 32px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.toast {
+	position: absolute;
+	z-index: 999;
+	top: 100px;
+}

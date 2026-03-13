@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>Modern Form Starter</title>
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/form.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+</head>
+
+<body>
+
+    <div class="bg"></div>
+    <div class="toast"></div>
+
+    <main class="container">
+        <div class="card">
+            <h1>Связаться с нами</h1>
+            <form id="contactForm">
+                <div class="field">
+                    <input type="text" name="firstName" placeholder=" " required>
+                    <img src="assets/icons/user.svg" class="icon icon-default">
+                    <img src="assets/icons/user-check.svg" class="icon icon-valid">
+                    <label>Имя</label>
+                    <span class="error"></span>
+                </div>
+
+                <div class="field">
+                    <input type="text" name="lastName" placeholder=" " required>
+                    <img src="assets/icons/user.svg" class="icon icon-default">
+                    <img src="assets/icons/user-check.svg" class="icon icon-valid">
+                    <label>Фамилия</label>
+                    <span class="error"></span>
+                </div>
+
+                <div class="field">
+                    <input type="tel" name="phone" placeholder=" " inputmode="tel" required>
+                    <img src="assets/icons/phone.svg" class="icon icon-default">
+                    <img src="assets/icons/phone-check.svg" class="icon icon-valid">
+                    <label>Телефон</label>
+                    <span class="error"></span>
+                </div>
+
+                <div class="field">
+                    <input type="email" name="email" placeholder=" " required>
+                    <img src="assets/icons/mail.svg" class="icon icon-default">
+                    <img src="assets/icons/mail-check.svg" class="icon icon-valid">
+                    <label>Email</label>
+                    <span class="error"></span>
+                </div>
+
+                <div class="field">
+                    <textarea name="message" placeholder=" " required></textarea>
+                    <img src="assets/icons/message.svg" class="icon icon-default">
+                    <img src="assets/icons/message-check.svg" class="icon icon-valid">
+                    <label>Сообщение</label>
+                    <span class="error"></span>
+                </div>
+
+                <div class="checkbox-field">
+                    <label class="checkbox">
+                        <input type="checkbox" name="agree">
+                        <span class="policy-text">
+                            Согласен с
+                            <a href="#" target="_blank" class="policy-link">
+                                политикой конфиденциальности
+                            </a>
+                        </span>
+                    </label>
+                    <span class="error"></span>
+                </div>
+
+                <button class="btn" type="submit">
+                    <span class="btn-text">Отправить</span>
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <script src="js/mask.js"></script>
+    <script src="js/validator.js"></script>
+    <script src="js/toast.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
